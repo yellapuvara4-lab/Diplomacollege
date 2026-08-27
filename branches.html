@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Branches</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7f5;
+            padding-bottom: 75px;
+        }
+
+        /* HEADER */
+
+        .header {
+            height: 60px;
+            background: #087d27;
+            color: white;
+
+            display: flex;
+            align-items: center;
+
+            padding: 0 16px;
+        }
+
+        .back {
+            font-size: 30px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        .header h2 {
+            font-size: 18px;
+        }
+
+
+        /* TITLE */
+
+        .title {
+            margin: 20px 15px 10px;
+            font-size: 20px;
+        }
+
+
+        /* BRANCH CARDS */
+
+        .card {
+            background: white;
+
+            margin: 10px 12px;
+
+            min-height: 70px;
+
+            border-radius: 11px;
+
+            display: flex;
+            align-items: center;
+
+            padding: 12px;
+
+            box-shadow: 0 2px 6px #ddd;
+
+            cursor: pointer;
+        }
+
+        .icon {
+            width: 44px;
+            height: 44px;
+
+            border-radius: 10px;
+
+            background: #e8f5eb;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 21px;
+
+            margin-right: 13px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .content b {
+            display: block;
+            font-size: 16px;
+        }
+
+        .content small {
+            color: #777;
+            display: block;
+            margin-top: 4px;
+        }
+
+        .arrow {
+            font-size: 25px;
+            color: #777;
+        }
+
+
+        /* BOTTOM NAV */
+
+        .bottom-nav {
+            position: fixed;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+            height: 68px;
+
+            background: white;
+
+            border-top: 1px solid #ddd;
+
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .bottom-nav a {
+            text-decoration: none;
+            color: #777;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            font-size: 19px;
+        }
+
+        .bottom-nav small {
+            font-size: 9px;
+            margin-top: 4px;
+        }
+
+        .bottom-nav .active {
+            color: #087d27;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <span class="back"
+              onclick="history.back()">‹</span>
+
+        <h2>Branches</h2>
+
+    </header>
+
+
+    <h3 class="title">
+        Diploma Branches
+    </h3>
+
+
+    <!-- CSE -->
+
+    <div class="card"
+         onclick="location.href='semesters.html'">
+
+        <div class="icon">💻</div>
+
+        <div class="content">
+
+            <b>CSE</b>
+
+            <small>
+                Computer Science & Engineering
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- ECE -->
+
+    <div class="card"
+         onclick="location.href='semesters.html'">
+
+        <div class="icon">📡</div>
+
+        <div class="content">
+
+            <b>ECE</b>
+
+            <small>
+                Electronics & Communication Engineering
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- EEE -->
+
+    <div class="card"
+         onclick="location.href='semesters.html'">
+
+        <div class="icon">⚡</div>
+
+        <div class="content">
+
+            <b>EEE</b>
+
+            <small>
+                Electrical & Electronics Engineering
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- MECH -->
+
+    <div class="card"
+         onclick="location.href='semesters.html'">
+
+        <div class="icon">⚙️</div>
+
+        <div class="content">
+
+            <b>MECH</b>
+
+            <small>
+                Mechanical Engineering
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- CIVIL -->
+
+    <div class="card"
+         onclick="location.href='semesters.html'">
+
+        <div class="icon">🏗️</div>
+
+        <div class="content">
+
+            <b>CIVIL</b>
+
+            <small>
+                Civil Engineering
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <a href="home.html">
+            🏠
+            <small>Home</small>
+        </a>
+
+        <a href="branches.html" class="active">
+            🏫
+            <small>Branches</small>
+        </a>
+
+        <a href="semesters.html">
+            🎓
+            <small>Semesters</small>
+        </a>
+
+        <a href="subjects.html">
+            📚
+            <small>Subjects</small>
+        </a>
+
+        <a href="fees.html">
+            ₹
+            <small>Fees</small>
+        </a>
+
+    </nav>
+
+
+</body>
+
+  </html>    
