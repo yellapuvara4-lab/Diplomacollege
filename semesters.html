@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Semesters</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7f5;
+            padding-bottom: 75px;
+        }
+
+        /* HEADER */
+
+        .header {
+            height: 60px;
+            background: #087d27;
+            color: white;
+
+            display: flex;
+            align-items: center;
+
+            padding: 0 16px;
+        }
+
+        .back {
+            font-size: 30px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        .header h2 {
+            font-size: 18px;
+        }
+
+
+        /* PAGE TITLE */
+
+        .title {
+            margin: 20px 15px 12px;
+            font-size: 20px;
+        }
+
+        .subtitle {
+            margin: 0 15px 15px;
+            color: #777;
+            font-size: 14px;
+        }
+
+
+        /* SEMESTER CARDS */
+
+        .card {
+            background: white;
+
+            margin: 10px 12px;
+
+            min-height: 68px;
+
+            border-radius: 11px;
+
+            display: flex;
+            align-items: center;
+
+            padding: 12px;
+
+            box-shadow: 0 2px 6px #ddd;
+
+            cursor: pointer;
+        }
+
+        .number {
+            width: 44px;
+            height: 44px;
+
+            background: #e8f5eb;
+            color: #087d27;
+
+            border-radius: 10px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 19px;
+            font-weight: bold;
+
+            margin-right: 13px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .content b {
+            display: block;
+            font-size: 16px;
+        }
+
+        .content small {
+            color: #777;
+            display: block;
+            margin-top: 4px;
+        }
+
+        .arrow {
+            font-size: 25px;
+            color: #777;
+        }
+
+
+        /* BOTTOM NAV */
+
+        .bottom-nav {
+            position: fixed;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+            height: 68px;
+
+            background: white;
+
+            border-top: 1px solid #ddd;
+
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .bottom-nav a {
+            text-decoration: none;
+            color: #777;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            font-size: 19px;
+        }
+
+        .bottom-nav small {
+            font-size: 9px;
+            margin-top: 4px;
+        }
+
+        .bottom-nav .active {
+            color: #087d27;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <span class="back"
+              onclick="history.back()">‹</span>
+
+        <h2>Semesters</h2>
+
+    </header>
+
+
+    <h3 class="title">
+        Diploma Semesters
+    </h3>
+
+    <p class="subtitle">
+        Select a semester to view subjects
+    </p>
+
+
+    <!-- SEMESTER 1 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">1</div>
+
+        <div class="content">
+
+            <b>1st Semester</b>
+
+            <small>
+                View 1st semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- SEMESTER 2 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">2</div>
+
+        <div class="content">
+
+            <b>2nd Semester</b>
+
+            <small>
+                View 2nd semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- SEMESTER 3 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">3</div>
+
+        <div class="content">
+
+            <b>3rd Semester</b>
+
+            <small>
+                View 3rd semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- SEMESTER 4 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">4</div>
+
+        <div class="content">
+
+            <b>4th Semester</b>
+
+            <small>
+                View 4th semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- SEMESTER 5 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">5</div>
+
+        <div class="content">
+
+            <b>5th Semester</b>
+
+            <small>
+                View 5th semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- SEMESTER 6 -->
+
+    <div class="card"
+         onclick="location.href='subjects.html'">
+
+        <div class="number">6</div>
+
+        <div class="content">
+
+            <b>6th Semester</b>
+
+            <small>
+                View 6th semester subjects
+            </small>
+
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <a href="home.html">
+            🏠
+            <small>Home</small>
+        </a>
+
+        <a href="branches.html">
+            🏫
+            <small>Branches</small>
+        </a>
+
+        <a href="semesters.html" class="active">
+            🎓
+            <small>Semesters</small>
+        </a>
+
+        <a href="subjects.html">
+            📚
+            <small>Subjects</small>
+        </a>
+
+        <a href="fees.html">
+            ₹
+            <small>Fees</small>
+        </a>
+
+    </nav>
+
+
+</body>
+
+</html>
