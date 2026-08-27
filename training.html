@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Training & Placements</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7f5;
+            padding-bottom: 75px;
+        }
+
+
+        /* HEADER */
+
+        .header {
+            height: 60px;
+
+            background: #087d27;
+            color: white;
+
+            display: flex;
+            align-items: center;
+
+            padding: 0 16px;
+        }
+
+        .back {
+            font-size: 30px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        .header h2 {
+            font-size: 18px;
+        }
+
+
+        /* INTRO */
+
+        .intro {
+            background: white;
+
+            margin: 15px 12px;
+
+            padding: 18px;
+
+            border-radius: 12px;
+
+            box-shadow: 0 2px 6px #ddd;
+        }
+
+        .intro h2 {
+            color: #087d27;
+            margin-bottom: 8px;
+        }
+
+        .intro p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+
+        /* STAT CARDS */
+
+        .stats {
+            display: flex;
+
+            gap: 10px;
+
+            margin: 12px;
+        }
+
+        .stat {
+            flex: 1;
+
+            background: white;
+
+            padding: 15px 8px;
+
+            text-align: center;
+
+            border-radius: 10px;
+
+            box-shadow: 0 2px 6px #ddd;
+        }
+
+        .stat b {
+            display: block;
+
+            color: #087d27;
+
+            font-size: 20px;
+        }
+
+        .stat small {
+            color: #777;
+
+            font-size: 10px;
+        }
+
+
+        /* SECTION TITLE */
+
+        .title {
+            margin: 20px 15px 10px;
+
+            font-size: 19px;
+        }
+
+
+        /* CARDS */
+
+        .card {
+            background: white;
+
+            margin: 9px 12px;
+
+            padding: 15px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 2px 6px #ddd;
+        }
+
+        .card h3 {
+            color: #087d27;
+
+            font-size: 16px;
+
+            margin-bottom: 7px;
+        }
+
+        .card p {
+            color: #666;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+
+        /* COMPANY */
+
+        .company {
+            display: flex;
+
+            align-items: center;
+
+            padding: 12px 0;
+
+            border-bottom: 1px solid #eee;
+        }
+
+        .company:last-child {
+            border-bottom: none;
+        }
+
+        .company-icon {
+            width: 40px;
+            height: 40px;
+
+            background: #e8f5eb;
+
+            border-radius: 9px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin-right: 12px;
+        }
+
+        .company-name {
+            font-weight: bold;
+        }
+
+        .company-info {
+            font-size: 12px;
+
+            color: #777;
+
+            margin-top: 3px;
+        }
+
+
+        /* BOTTOM NAV */
+
+        .bottom-nav {
+            position: fixed;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+
+            height: 68px;
+
+            background: white;
+
+            border-top: 1px solid #ddd;
+
+            display: flex;
+
+            justify-content: space-around;
+
+            align-items: center;
+        }
+
+        .bottom-nav a {
+            text-decoration: none;
+
+            color: #777;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            font-size: 19px;
+        }
+
+        .bottom-nav small {
+            font-size: 9px;
+
+            margin-top: 4px;
+        }
+
+        .bottom-nav .active {
+            color: #087d27;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <span class="back"
+              onclick="history.back()">‹</span>
+
+        <h2>Training & Placements</h2>
+
+    </header>
+
+
+    <!-- INTRO -->
+
+    <section class="intro">
+
+        <h2>Training & Placements</h2>
+
+        <p>
+            Get information about training,
+            placement opportunities and
+            career development programs.
+        </p>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <div class="stats">
+
+        <div class="stat">
+
+            <b>85%</b>
+
+            <small>
+                Placement Rate
+            </small>
+
+        </div>
+
+
+        <div class="stat">
+
+            <b>20+</b>
+
+            <small>
+                Companies
+            </small>
+
+        </div>
+
+
+        <div class="stat">
+
+            <b>100+</b>
+
+            <small>
+                Students
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <!-- TRAINING -->
+
+    <h3 class="title">
+        Training Programs
+    </h3>
+
+
+    <div class="card">
+
+        <h3>Technical Training</h3>
+
+        <p>
+            Programming, technical skills,
+            practical laboratory training and
+            industry-oriented learning.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Soft Skills Training</h3>
+
+        <p>
+            Communication skills,
+            interview preparation,
+            teamwork and professional skills.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Placement Preparation</h3>
+
+        <p>
+            Aptitude tests, technical interviews,
+            resume preparation and mock interviews.
+        </p>
+
+    </div>
+
+
+    <!-- COMPANIES -->
+
+    <h3 class="title">
+        Placement Companies
+    </h3>
+
+
+    <div class="card">
+
+
+        <div class="company">
+
+            <div class="company-icon">
+                💼
+            </div>
+
+            <div>
+
+                <div class="company-name">
+                    Company 1
+                </div>
+
+                <div class="company-info">
+                    Software & Technology
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="company">
+
+            <div class="company-icon">
+                🏢
+            </div>
+
+            <div>
+
+                <div class="company-name">
+                    Company 2
+                </div>
+
+                <div class="company-info">
+                    Engineering & Services
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="company">
+
+            <div class="company-icon">
+                💻
+            </div>
+
+            <div>
+
+                <div class="company-name">
+                    Company 3
+                </div>
+
+                <div class="company-info">
+                    IT & Software
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <a href="home.html">
+            🏠
+            <small>Home</small>
+        </a>
+
+        <a href="branches.html">
+            🏫
+            <small>Branches</small>
+        </a>
+
+        <a href="semesters.html">
+            🎓
+            <small>Semesters</small>
+        </a>
+
+        <a href="subjects.html">
+            📚
+            <small>Subjects</small>
+        </a>
+
+        <a href="training.html"
+           class="active">
+            💼
+            <small>Training</small>
+        </a>
+
+    </nav>
+
+
+</body>
+
+</html>
